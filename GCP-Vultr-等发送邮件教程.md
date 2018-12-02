@@ -108,4 +108,3 @@ $System_Config['smtp_ssl'] = 'true';
 <p>点控制面板左边的Senders,再点右边的Create New Sender
 <img src="https://camo.githubusercontent.com/0982c9bcff5fe95eb132c01a98e65d645b4980aa/68747470733a2f2f7075752e73682f427250734c2f323532343631353031382e6a7067" alt="img" data-canonical-src="https://puu.sh/BrPsL/2524615018.jpg"></p>
 
-        </div>
